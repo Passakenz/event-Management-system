@@ -1,0 +1,26 @@
+{
+  "project": {
+    "model": {
+    "id" : "3",
+      "name": "Event Management System"
+    },
+    "sumStudentId": 204032593
+  }
+}
+
+"contributor": [
+  {
+    "fullname": "ภาสกร ศิลปไพบูลย์",
+    "username": "Passakenz",
+    "studentId": "68010864"
+
+    "fullname": "ภาสกร ชีรชานนท์",
+    "username": "PeteZaa-a",
+    "studentId": "68010862"
+
+    "fullanme": "ภาสวุฒิ อิ่มสำราญ",
+    "username":" ",
+    "studentId": "68010867"
+  }
+]
+    
